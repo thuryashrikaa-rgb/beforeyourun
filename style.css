@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f4;color:#202727;font:15px/1.5 system-ui,sans-serif}
+header{background:white;border-bottom:1px solid #ddd}
+header div,main{width:min(920px,92%);margin:auto}
+header div,.heading,nav,.terminal{display:flex;align-items:center;gap:10px}
+header div,.heading{justify-content:space-between;padding:17px 0}
+b{font-size:19px;letter-spacing:-.7px}
+i{font: bold 17px monospace;color:#a1f8c2;background:#162c29;padding:6px;border-radius:8px;margin-right:6px}
+small,span,label{color:#087654}
+main{padding:32px 0 60px}
+h1{font-size:clamp(32px,5vw,46px);letter-spacing:-2px;line-height:1.15;margin:0}
+p{color:#566361;margin:8px 0 22px}
+nav{flex-wrap:wrap;gap:6px}
+button,summary{cursor:pointer}
+button{font:inherit;font-size:13px;font-weight:550;border:1px solid #d4dbd7;background:white;color:#34443e;padding:7px 13px;border-radius:8px}
+button:hover,button[aria-pressed=true]{background:#dcf7e9;color:#145239;border-color:#36996b}
+#reset{margin-left:auto;background:none;border:none}
+.terminal{background:#162624;border-radius:12px;padding:22px 20px;margin:12px 0;font:18px monospace}
+label{color:#80f7b0}
+#cmd{border:0;background:none;color:white;font:inherit;width:100%;min-width:0}
+#cmd:focus{outline:none}
+.terminal:focus-within{box-shadow:0 0 0 3px #76c5a0}
+#status{color:#116248;font-weight:550}
+#status.warn,.danger{color:#ad3924}
+h2{font-size:14px;margin:24px 0 10px}
+#steps{display:flex;gap:8px;flex-wrap:wrap}
+#steps button,code,pre,td:first-child{font:14px monospace}
+#steps button{padding:11px}
+#steps small{margin-left:10px}
+#help,#note{font-size:14px}
+article{background:white;border:1px solid #d9e0da;border-radius:14px;overflow:auto}
+.heading,pre{padding:15px 20px;margin:0}
+pre{line-height:1.9}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+td,th{padding:9px 20px;border-top:1px solid #edf0ed}
+th{background:#f6f8f6;font-size:12px;color:#55605b}
+td input{width:80px;border:1px solid #dae0dd;border-radius:5px;padding:4px 6px;font:inherit}
+.danger{background:#fff3ee}
+summary{font-weight:600}
+@media(max-width:600px){td,th{padding:8px 6px}table,td:first-child{font-size:12px}td input{width:60px}button{padding:7px}header small{font-size:11px}.terminal{font-size:15px;padding:16px 10px}#steps button{padding:8px}main{padding-top:24px}}

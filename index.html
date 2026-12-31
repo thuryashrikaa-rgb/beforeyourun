@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeforeYouRun • Shell playground</title>
+<link rel="stylesheet" href="style.css">
+<header><div><b><i>&gt;_</i> BeforeYouRun</b><small>● &nbsp; Offline simulator</small></div></header>
+<main>
+<h1>See what changes<span>.</span></h1>
+<p>Explore a shell command on sample data. Nothing runs on your computer.</p>
+<nav><button id="clean">Log cleanup</button><button id="read">File search</button><button id="pipe">Count errors</button><button id="reset">↺ Reset</button></nav>
+<section class="terminal"><label for="cmd">$</label><input id="cmd" aria-label="Command" spellcheck="false" autocomplete="off"></section>
+<div id="status" role="status"></div>
+<section id="view">
+<h2>Command walkthrough</h2>
+<div id="steps"></div><p id="help"></p>
+<article><div class="heading"><strong id="title"></strong><small id="count"></small></div>
+<div id="results"></div></article>
+<p id="note"></p>
+</section>
+<details><summary>Supported commands &amp; limits</summary>
+<p>Use <code>find . -type f</code> with optional <code>-name "*.log"</code>, <code>-mtime +7</code> and a final <code>-delete</code>. Edit a file's age in hours to test the boundary.</p>
+<p>Or start with <code>cat access.log</code> and pipe into <code>grep ERROR</code>, <code>sort</code> or <code>uniq -c</code>. Each example uses its own sample data.</p>
+<p>This is a teaching model for a small subset of Unix commands. It does not model permissions, links, errors, shell expansion or real directories. Never use the preview as approval to run a command.</p></details>
+</main>
+<script src="engine.js"></script><script src="app.js"></script></html>
